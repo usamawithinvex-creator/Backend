@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+/dist
+/build
+
+# IDE
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Others
+*.swp
+*.swo
